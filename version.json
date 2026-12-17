@@ -1,0 +1,13 @@
+{
+  "version": "1.42",
+  "notes": {
+    "zh": "- 新增自动检查更新：打开软件会自动检查新版本，右上角也可以手动「检查更新」\n- 更新时自动下载、校验并覆盖安装，完成后自动重新打开（设置和快捷方式保持不变）",
+    "ja": "- 自動アップデート確認を追加：起動時に新しいバージョンを確認、右上の「アップデート確認」でも確認できます\n- 更新は自動でダウンロード・検証・上書きインストールし、完了後に自動で再起動（設定とショートカットはそのまま）",
+    "en": "- Automatic update check on startup, plus a \"Check updates\" button at the top right\n- Updates are downloaded, verified and installed automatically, then the tool restarts (settings and shortcuts are kept)"
+  },
+  "urls": [
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.42/Phone_Flash_Tool_Setup_1.42.exe"
+  ],
+  "size": 70655488,
+  "sha256": "bbdb7ddaa5fb34827f4272b05d91a427161919cf0609491a365e1491446b2a26"
+}
