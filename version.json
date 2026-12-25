@@ -1,13 +1,13 @@
 {
-  "version": "1.74",
+  "version": "1.75",
   "notes": {
     "zh": "- 新增自动检查更新：打开软件会自动检查新版本，右上角也可以手动「检查更新」\n- 更新时自动下载、校验并覆盖安装，完成后自动重新打开（设置和快捷方式保持不变）\n- 包含到 v1.70 为止的全部改进",
     "ja": "- 自動アップデート確認を追加：起動時に新しいバージョンを確認、右上の「アップデート確認」でも確認できます\n- 更新は自動でダウンロード・検証・上書きインストールし、完了後に自動で再起動（設定とショートカットはそのまま）\n- v1.70 までのすべての改善を含みます",
     "en": "- Automatic update check on startup, plus a \"Check updates\" button at the top right\n- Updates are downloaded, verified and installed automatically, then the tool restarts (settings and shortcuts are kept)\n- Includes all improvements up to v1.70"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.74/Phone_Flash_Tool_Setup_1.74.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.75/Phone_Flash_Tool_Setup_1.75.exe"
   ],
-  "size": 62353920,
-  "sha256": "d91d37d7be4b5fae5041577b24990e6103b0f8c83a555cb51f3978ba3e120495"
+  "size": 62354944,
+  "sha256": "efeaa24d487a78d0d9ac829c9fb75a983cfafc534770589276e66de43a40c694"
 }
