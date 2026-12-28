@@ -1,13 +1,13 @@
 {
-  "version": "1.83",
+  "version": "1.84",
   "notes": {
-    "zh": "- 索尼刷机安全修复：读取设备信息时不能开始刷机，避免两边同时操作手机导致刷机中断\n- 索尼：电脑上另外开着 newflasher（命令行刷机）时，软件不再自动读取手机，也不能同时开始刷机\n- 索尼：刷机结束后 90 秒内不自动读取手机（手机正在重启）\n- 索尼：读取手机改为独占连接，不会和其他刷机程序抢 USB\n- 包含 v1.82 的全部改进（newflasher 61 版等）",
-    "ja": "- Sony 書き込みの安全性を修正：端末情報の読み取り中は書き込みを開始できないようにし、同時操作による中断を防止\n- Sony：別の newflasher（コマンドライン）が実行中の場合、自動読み取りと書き込み開始を行わない\n- Sony：書き込み終了後 90 秒間は自動読み取りを行わない（端末の再起動中のため）\n- Sony：端末の読み取りを排他接続に変更し、他の書き込みツールと USB を取り合わない\n- v1.82 のすべての改善を含みます（newflasher 61 など）",
-    "en": "- Sony flashing safety fix: flashing can no longer start while device info is being read, preventing interrupted flashes\n- Sony: no automatic reading and no flash start while another newflasher (command line) is running\n- Sony: no automatic reading for 90 seconds after a flash finishes (the phone is restarting)\n- Sony: device reading now uses an exclusive connection and no longer competes for USB with other flash tools\n- Includes all improvements from v1.82 (newflasher 61 and more)"
+    "zh": "- 索尼：打开 XperiFirm 等工具时，日志里不再显示「已打开：…」\n- 包含 v1.83 的全部改进（刷机安全修复、newflasher 61 版等）",
+    "ja": "- Sony：XperiFirm などのツールを開いた時、ログに「起動しました：…」を表示しないように変更\n- v1.83 のすべての改善を含みます（書き込みの安全性修正、newflasher 61 など）",
+    "en": "- Sony: the log no longer shows \"Opened: …\" when XperiFirm or other tools are opened\n- Includes all improvements from v1.83 (flashing safety fixes, newflasher 61 and more)"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.83/Phone_Flash_Tool_Setup_1.83.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.84/Phone_Flash_Tool_Setup_1.84.exe"
   ],
   "size": 65753088,
-  "sha256": "a446e7a39bf8313ddd8915a3edb5af49f3912633bd795adf2da99bc33fe65b9e"
+  "sha256": "b696945b955265b5aa1bc0ddf99215e5aee02f8d431d9ff979092046f2277f89"
 }
