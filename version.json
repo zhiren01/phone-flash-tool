@@ -1,13 +1,13 @@
 {
-  "version": "1.81",
+  "version": "1.82",
   "notes": {
-    "zh": "- 新增自动检查更新：打开软件会自动检查新版本，右上角也可以手动「检查更新」\n- 更新时自动下载、校验并覆盖安装，完成后自动重新打开（设置和快捷方式保持不变）\n- 包含到 v1.70 为止的全部改进",
-    "ja": "- 自動アップデート確認を追加：起動時に新しいバージョンを確認、右上の「アップデート確認」でも確認できます\n- 更新は自動でダウンロード・検証・上書きインストールし、完了後に自動で再起動（設定とショートカットはそのまま）\n- v1.70 までのすべての改善を含みます",
-    "en": "- Automatic update check on startup, plus a \"Check updates\" button at the top right\n- Updates are downloaded, verified and installed automatically, then the tool restarts (settings and shortcuts are kept)\n- Includes all improvements up to v1.70"
+    "zh": "- 索尼刷机：newflasher 更新到 61 版（修复新机型固件解析问题）\n- 索尼：插上手机自动识别；刷机页显示手机和固件是否一致；电量低时提醒\n- 苹果：设备卡片界面；备份和还原分开；还原进度和用时显示\n- 所有勾选框和下拉框会记住上一次的选择\n- 列表下方可以拖动调整高度",
+    "ja": "- Sony：newflasher をバージョン 61 に更新（新機種ファームウェアの解析問題を修正）\n- Sony：接続すると自動認識、書き込み画面で端末とファームウェアの一致を表示、バッテリー残量が少ない時に警告\n- Apple：デバイスカード表示、バックアップと復元を分離、復元の進捗と経過時間を表示\n- チェックボックスとドロップダウンの前回の選択を記憶\n- リストの下をドラッグして高さを調整可能",
+    "en": "- Sony: newflasher updated to version 61 (fixes firmware parsing on newer models)\n- Sony: automatic detection when plugged in, phone/firmware match shown on the flash page, low battery warning\n- Apple: device card view, separate Backup and Restore tabs, restore progress and elapsed time\n- Check boxes and drop-down lists remember the last choice\n- Lists can be resized by dragging the bar below them"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.81/Phone_Flash_Tool_Setup_1.81.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.82/Phone_Flash_Tool_Setup_1.82.exe"
   ],
-  "size": 62381568,
-  "sha256": "34688d30a1aa0c311ec78b4ba6b17f207fdff7c519ff45e8a3a11534b1ea8060"
+  "size": 65752064,
+  "sha256": "ca6581d5cfe2b874c52d00e81e6ec2374ad446917c5ed83de5884996418d145d"
 }
