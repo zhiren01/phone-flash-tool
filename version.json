@@ -1,13 +1,13 @@
 {
-  "version": "1.82",
+  "version": "1.83",
   "notes": {
-    "zh": "- 索尼刷机：newflasher 更新到 61 版（修复新机型固件解析问题）\n- 索尼：插上手机自动识别；刷机页显示手机和固件是否一致；电量低时提醒\n- 苹果：设备卡片界面；备份和还原分开；还原进度和用时显示\n- 所有勾选框和下拉框会记住上一次的选择\n- 列表下方可以拖动调整高度",
-    "ja": "- Sony：newflasher をバージョン 61 に更新（新機種ファームウェアの解析問題を修正）\n- Sony：接続すると自動認識、書き込み画面で端末とファームウェアの一致を表示、バッテリー残量が少ない時に警告\n- Apple：デバイスカード表示、バックアップと復元を分離、復元の進捗と経過時間を表示\n- チェックボックスとドロップダウンの前回の選択を記憶\n- リストの下をドラッグして高さを調整可能",
-    "en": "- Sony: newflasher updated to version 61 (fixes firmware parsing on newer models)\n- Sony: automatic detection when plugged in, phone/firmware match shown on the flash page, low battery warning\n- Apple: device card view, separate Backup and Restore tabs, restore progress and elapsed time\n- Check boxes and drop-down lists remember the last choice\n- Lists can be resized by dragging the bar below them"
+    "zh": "- 索尼刷机安全修复：读取设备信息时不能开始刷机，避免两边同时操作手机导致刷机中断\n- 索尼：电脑上另外开着 newflasher（命令行刷机）时，软件不再自动读取手机，也不能同时开始刷机\n- 索尼：刷机结束后 90 秒内不自动读取手机（手机正在重启）\n- 索尼：读取手机改为独占连接，不会和其他刷机程序抢 USB\n- 包含 v1.82 的全部改进（newflasher 61 版等）",
+    "ja": "- Sony 書き込みの安全性を修正：端末情報の読み取り中は書き込みを開始できないようにし、同時操作による中断を防止\n- Sony：別の newflasher（コマンドライン）が実行中の場合、自動読み取りと書き込み開始を行わない\n- Sony：書き込み終了後 90 秒間は自動読み取りを行わない（端末の再起動中のため）\n- Sony：端末の読み取りを排他接続に変更し、他の書き込みツールと USB を取り合わない\n- v1.82 のすべての改善を含みます（newflasher 61 など）",
+    "en": "- Sony flashing safety fix: flashing can no longer start while device info is being read, preventing interrupted flashes\n- Sony: no automatic reading and no flash start while another newflasher (command line) is running\n- Sony: no automatic reading for 90 seconds after a flash finishes (the phone is restarting)\n- Sony: device reading now uses an exclusive connection and no longer competes for USB with other flash tools\n- Includes all improvements from v1.82 (newflasher 61 and more)"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.82/Phone_Flash_Tool_Setup_1.82.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.83/Phone_Flash_Tool_Setup_1.83.exe"
   ],
-  "size": 65752064,
-  "sha256": "ca6581d5cfe2b874c52d00e81e6ec2374ad446917c5ed83de5884996418d145d"
+  "size": 65753088,
+  "sha256": "a446e7a39bf8313ddd8915a3edb5af49f3912633bd795adf2da99bc33fe65b9e"
 }
