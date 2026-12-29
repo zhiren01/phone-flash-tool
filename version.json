@@ -1,13 +1,13 @@
 {
-  "version": "1.86",
+  "version": "1.87",
   "notes": {
-    "zh": "- 换页、切换品牌、换主题时不再闪烁\n- 酒红主题换成新配色：近黑底色、深红卡片和按钮",
-    "ja": "- ページやメーカー、テーマを切り替えた時のちらつきを解消\n- ワインレッドのテーマを新しい配色に変更（黒に近い背景と深い赤）",
-    "en": "- No more flicker when switching pages, brands or themes\n- New colors for the wine red theme: near-black background with deep red cards and buttons"
+    "zh": "- 修复索尼双槽机型（A/B 槽）刷完卡 logo：手机在 B 槽时自动改刷 A 槽\n- 修复刷机中途出错却显示「刷机完成」",
+    "ja": "- Xperia の A/B スロット機種で書き込み後にロゴで止まる問題を修正（スロット B の場合は自動で A に書き込み）\n- 書き込みが途中で失敗しても「完了」と表示される問題を修正",
+    "en": "- Fixed Xperia A/B phones hanging on the logo after flashing: phones on slot B are now flashed to slot A automatically\n- Fixed failed flashes being shown as complete"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.86/Phone_Flash_Tool_Setup_1.86.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.87/Phone_Flash_Tool_Setup_1.87.exe"
   ],
-  "size": 65819136,
-  "sha256": "59f3d7461b5f0fc2298f9b54454c1bbfdcda46dde157563dcf977ed022b3241c"
+  "size": 65824256,
+  "sha256": "d7febe2c000cc7abf75cb9507eaceda2eb88d38013e73ff14f6f3e6b33c15202"
 }
