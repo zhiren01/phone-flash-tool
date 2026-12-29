@@ -1,13 +1,13 @@
 {
-  "version": "1.88",
+  "version": "1.89",
   "notes": {
-    "zh": "- 索尼刷机：开刷前先检查固件文件，坏了不会开始刷\n- 索尼刷机：日志改成中文，进度更准，完整日志自动保存\n- 索尼刷机：显示手机当前槽位（A / B）\n- 酒红主题：面板调亮调红，和背景分得更清楚",
-    "ja": "- Xperia：書き込み前にファームウェアを確認し、破損していれば開始しません\n- Xperia：ログを見やすくし、進捗をより正確に。詳細ログは自動保存\n- Xperia：現在のスロット（A / B）を表示\n- ワインレッド：パネルを明るくして背景と見分けやすく",
-    "en": "- Xperia: firmware files are checked before flashing, damaged ones are refused\n- Xperia: readable log, more accurate progress, full log saved automatically\n- Xperia: shows the current slot (A / B)\n- Wine red theme: panels are brighter and stand out from the background"
+    "zh": "- 酒红主题换回原来的配色（和 PS 维修工具一样）",
+    "ja": "- ワインレッドのテーマを元の配色に戻しました（PS 修理ツールと同じ）",
+    "en": "- Wine red theme: original colors are back (same as the PS repair tool)"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.88/Phone_Flash_Tool_Setup_1.88.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.89/Phone_Flash_Tool_Setup_1.89.exe"
   ],
   "size": 65853952,
-  "sha256": "4e2957d135249371e8ee5e57321e17f83c772deba3418f70795d0e56c9a2c5e2"
+  "sha256": "84539dfa9ebc323277daa3303745bf4144f4c1fb0eb392030fd09a80d9d160f6"
 }
