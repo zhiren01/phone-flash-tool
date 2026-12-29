@@ -1,13 +1,13 @@
 {
-  "version": "1.87",
+  "version": "1.88",
   "notes": {
-    "zh": "- 修复索尼双槽机型（A/B 槽）刷完卡 logo：手机在 B 槽时自动改刷 A 槽\n- 修复刷机中途出错却显示「刷机完成」",
-    "ja": "- Xperia の A/B スロット機種で書き込み後にロゴで止まる問題を修正（スロット B の場合は自動で A に書き込み）\n- 書き込みが途中で失敗しても「完了」と表示される問題を修正",
-    "en": "- Fixed Xperia A/B phones hanging on the logo after flashing: phones on slot B are now flashed to slot A automatically\n- Fixed failed flashes being shown as complete"
+    "zh": "- 索尼刷机：开刷前先检查固件文件，坏了不会开始刷\n- 索尼刷机：日志改成中文，进度更准，完整日志自动保存\n- 索尼刷机：显示手机当前槽位（A / B）\n- 酒红主题：面板调亮调红，和背景分得更清楚",
+    "ja": "- Xperia：書き込み前にファームウェアを確認し、破損していれば開始しません\n- Xperia：ログを見やすくし、進捗をより正確に。詳細ログは自動保存\n- Xperia：現在のスロット（A / B）を表示\n- ワインレッド：パネルを明るくして背景と見分けやすく",
+    "en": "- Xperia: firmware files are checked before flashing, damaged ones are refused\n- Xperia: readable log, more accurate progress, full log saved automatically\n- Xperia: shows the current slot (A / B)\n- Wine red theme: panels are brighter and stand out from the background"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.87/Phone_Flash_Tool_Setup_1.87.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.88/Phone_Flash_Tool_Setup_1.88.exe"
   ],
-  "size": 65824256,
-  "sha256": "d7febe2c000cc7abf75cb9507eaceda2eb88d38013e73ff14f6f3e6b33c15202"
+  "size": 65853952,
+  "sha256": "4e2957d135249371e8ee5e57321e17f83c772deba3418f70795d0e56c9a2c5e2"
 }
