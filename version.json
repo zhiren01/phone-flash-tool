@@ -1,13 +1,13 @@
 {
-  "version": "1.90",
+  "version": "1.91",
   "notes": {
-    "zh": "- 索尼：刷机模式读不到电量的机型不再显示 0%；开机时用 ADB 读过的，显示真实电量\n- 索尼：可以切换开机槽位 A / B（设备信息页）\n- 苹果：点进刷机页面更快，不再卡顿",
-    "ja": "- Xperia：書き込みモードで残量を取得できない機種で 0% と表示される問題を修正。ADB で読み取った実際の残量を表示\n- Xperia：起動スロット A / B の切替に対応（端末情報ページ）\n- iPhone：書き込みページを開く時の引っかかりを改善",
-    "en": "- Xperia: phones that cannot report battery in flash mode no longer show 0%; the real level read over ADB is shown\n- Xperia: boot slot A / B can be switched (device info page)\n- iPhone: the flash page opens faster"
+    "zh": "- 切换页面和品牌更快：点一下马上就换，安卓备份第一次打开不再停顿\n- 索尼：固件文件夹放到后台读取，硬盘休眠时不会卡住界面",
+    "ja": "- ページやメーカーの切り替えを高速化（Android バックアップの初回表示の待ちを解消）\n- Xperia：ファームウェアフォルダをバックグラウンドで読み込み、画面が止まらないように改善",
+    "en": "- Switching pages and brands is much faster, including the first opening of Android backup\n- Xperia: firmware folders are read in the background, so a sleeping disk no longer freezes the window"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.90/Phone_Flash_Tool_Setup_1.90.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.91/Phone_Flash_Tool_Setup_1.91.exe"
   ],
-  "size": 65869824,
-  "sha256": "d5e2100c3b7cf520149ec24dfbf396166ad9327fe10fc53b1526eb6369151cc4"
+  "size": 65874944,
+  "sha256": "77da5fa8fcc80068b7b1bfb36b0b9a5be405c31838e56159499cd667b0de1394"
 }
