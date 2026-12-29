@@ -1,13 +1,13 @@
 {
-  "version": "1.85",
+  "version": "1.86",
   "notes": {
-    "zh": "- 全新界面：左侧图标导航（可收起），右侧显示手机和设备信息，底部日志可复制、放大、收起\n- 刷机、备份、还原时，手机周围显示环形进度、当前步骤和用时；成功显示绿色对勾，失败显示原因\n- 四种主题：酒红、薄荷绿、科技蓝、浅色，点右上角的色点切换\n- 窗口边缘流光跟随状态变化，可以调节亮度、速度、粗细\n- 索尼：刷机安全提示补上日文和英文",
-    "ja": "- 新しい画面：左に折りたためるアイコンメニュー、右に端末と端末情報、下のログはコピー・拡大・折りたたみに対応\n- 書き込み・バックアップ・復元中は端末の周りに進捗リング、現在の手順、経過時間を表示。成功は緑のチェック、失敗は原因を表示\n- テーマ 4 種類（ワインレッド・ミントグリーン・テックブルー・ライト）。右上の色の点で切り替え\n- ウィンドウの縁の光が状態に合わせて変化。明るさ・速さ・太さを調整可能\n- Sony：書き込みの安全に関するメッセージを日本語・英語に対応",
-    "en": "- New interface: collapsible icon navigation on the left, phone and device info on the right, and a log you can copy, enlarge or hide\n- While flashing, backing up or restoring, a progress ring shows percentage, current step and elapsed time; green check on success, reason shown on failure\n- Four themes: wine red, mint, tech blue and light, switched with the color dots at the top right\n- The window edge glow follows the current state, with adjustable brightness, speed and thickness\n- Sony: flashing safety messages are now available in Japanese and English"
+    "zh": "- 换页、切换品牌、换主题时不再闪烁\n- 酒红主题换成新配色：近黑底色、深红卡片和按钮",
+    "ja": "- ページやメーカー、テーマを切り替えた時のちらつきを解消\n- ワインレッドのテーマを新しい配色に変更（黒に近い背景と深い赤）",
+    "en": "- No more flicker when switching pages, brands or themes\n- New colors for the wine red theme: near-black background with deep red cards and buttons"
   },
   "urls": [
-    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.85/Phone_Flash_Tool_Setup_1.85.exe"
+    "https://github.com/zhiren01/phone-flash-tool/releases/download/v1.86/Phone_Flash_Tool_Setup_1.86.exe"
   ],
-  "size": 65817088,
-  "sha256": "1fa122067925a31077f5877e2ce1dcb726c51bfcbd51f318a62289226125c537"
+  "size": 65819136,
+  "sha256": "59f3d7461b5f0fc2298f9b54454c1bbfdcda46dde157563dcf977ed022b3241c"
 }
